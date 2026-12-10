@@ -1,0 +1,40 @@
+{
+  "project": "TheLodgeEdit",
+  "reference_image": "design/reference-web.png",
+  "screenshots_dir": "screenshots",
+  "iteration": 3,
+  "max_iterations": 6,
+  "status": "completed",
+  "playwright_engine": "webkit",
+  "playwright_check": "passed_0_console_errors",
+  "rules": {
+    "S1": "pass",
+    "S2": "pass",
+    "S3": "pass",
+    "S4": "pass",
+    "S5": "pass",
+    "S6": "pass",
+    "S7": "pass",
+    "S8": "pass",
+    "S9": "pass",
+    "S10": "pass",
+    "S11": "pass",
+    "S12": "pass",
+    "S13": "pass"
+  },
+  "last_verdicts": [
+    { "rule": "S1", "verdict": "PASS", "fix": "" },
+    { "rule": "S2", "verdict": "PASS", "fix": "" },
+    { "rule": "S3", "verdict": "PASS", "fix": "" },
+    { "rule": "S4", "verdict": "PASS", "fix": "" },
+    { "rule": "S5", "verdict": "PASS", "fix": "" },
+    { "rule": "S6", "verdict": "PASS", "fix": "" },
+    { "rule": "S7", "verdict": "PASS", "fix": "" },
+    { "rule": "S8", "verdict": "PASS", "fix": "" },
+    { "rule": "S9", "verdict": "PASS", "fix": "" },
+    { "rule": "S10", "verdict": "PASS", "fix": "" },
+    { "rule": "S11", "verdict": "PASS", "fix": "" },
+    { "rule": "S12", "verdict": "PASS", "fix": "" },
+    { "rule": "S13", "verdict": "PASS", "fix": "" }
+  ]
+}
